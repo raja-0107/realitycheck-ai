@@ -1,0 +1,33 @@
+{
+  "model_file": "manipulation_detector.keras",
+  "trained_at_utc": "2026-12-10T05:34:35.047295+00:00",
+  "dataset": {
+    "kaggle_slug": "divg07/casia-20-image-tampering-detection-dataset",
+    "url": "https://www.kaggle.com/datasets/divg07/casia-20-image-tampering-detection-dataset",
+    "license": "CASIA v2.0 Academic / Non-Commercial Research benchmark (check Kaggle data card terms before commercial use)",
+    "train_samples": 8692,
+    "val_samples": 1863,
+    "test_samples": 1863
+  },
+  "metrics": {
+    "train_accuracy_final": 0.848366,
+    "val_accuracy_final": 0.764895,
+    "test_accuracy": 0.716586,
+    "test_precision": 0.612782,
+    "test_recall": 0.848958,
+    "test_f1_score": 0.71179,
+    "test_roc_auc": 0.801519,
+    "confusion_matrix": {
+      "tn": 683,
+      "fp": 412,
+      "fn": 116,
+      "tp": 652
+    }
+  },
+  "generalization_check": {
+    "status": "warning_overfitting_detected",
+    "train_val_accuracy_gap": 0.083471,
+    "val_test_accuracy_gap": 0.048309,
+    "note": "Metrics reflect within-distribution CASIA v2.0 held-out test split only; real-world edits may differ."
+  }
+}

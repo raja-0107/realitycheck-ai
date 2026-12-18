@@ -1,0 +1,33 @@
+{
+  "model_file": "image_detector.keras",
+  "trained_at_utc": "2026-12-09T14:19:50.966540+00:00",
+  "dataset": {
+    "repo_id": "Parveshiiii/AI-vs-Real",
+    "url": "https://huggingface.co/datasets/Parveshiiii/AI-vs-Real",
+    "license": "MIT (verify individual upstream image/generator terms before commercial redistribution)",
+    "train_samples": 9792,
+    "val_samples": 2098,
+    "test_samples": 2099
+  },
+  "metrics": {
+    "train_accuracy_final": 0.999796,
+    "val_accuracy_final": 0.990467,
+    "test_accuracy": 0.989519,
+    "test_precision": 0.96139,
+    "test_recall": 0.996,
+    "test_f1_score": 0.978389,
+    "test_roc_auc": 0.999611,
+    "confusion_matrix": {
+      "tn": 1579,
+      "fp": 20,
+      "fn": 2,
+      "tp": 498
+    }
+  },
+  "generalization_check": {
+    "status": "healthy_within_distribution_fit",
+    "train_val_accuracy_gap": 0.009329,
+    "val_test_accuracy_gap": 0.000948,
+    "note": "Metrics reflect within-distribution test split only; real-world unseen generators may differ."
+  }
+}

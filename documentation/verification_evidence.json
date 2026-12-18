@@ -1,0 +1,103 @@
+{
+  "environment": {
+    "python_version": "3.11.2",
+    "platform": "Linux-4.19.0-gvisor-x86_64-with-glibc2.36",
+    "dependencies": {
+      "tensorflow": {
+        "installed": true,
+        "version": "2.18.1"
+      },
+      "numpy": {
+        "installed": true,
+        "version": "2.0.2"
+      },
+      "pillow": {
+        "installed": true,
+        "version": "13.0.0"
+      },
+      "opencv": {
+        "installed": true,
+        "version": "5.1.0.95"
+      },
+      "fastapi": {
+        "installed": true,
+        "version": "0.165.2"
+      },
+      "reportlab": {
+        "installed": true,
+        "version": "5.1.3"
+      }
+    }
+  },
+  "models": {
+    "efficientnet": {
+      "model": {
+        "name": "EfficientNet-B0",
+        "loaded": false,
+        "status": "weights_missing",
+        "reason": "No trained EfficientNet-B0 checkpoint found in efficientnet/. Place a trained .keras/.h5 model or run backend/scripts/train_efficientnet.py.",
+        "input_size": [
+          224,
+          224
+        ],
+        "classes": [
+          "real",
+          "ai_generated"
+        ],
+        "last_conv_layer": null
+      },
+      "contract_verified": false,
+      "inference_smoke_test": {
+        "executed": false,
+        "status": "skipped_model_not_loaded",
+        "inference_ms": null,
+        "probability_sum_valid": null
+      }
+    },
+    "manipulation_classifier": {
+      "model": {
+        "name": "Image Manipulation Classifier",
+        "loaded": false,
+        "status": "weights_missing",
+        "reason": "No trained manipulation classifier found in manipulation_classifier/. Place a trained .keras/.h5 model or run backend/scripts/train_manipulation.py.",
+        "input_size": [
+          224,
+          224
+        ],
+        "classes": [
+          "authentic",
+          "manipulated"
+        ],
+        "last_conv_layer": null
+      },
+      "contract_verified": false,
+      "inference_smoke_test": {
+        "executed": false,
+        "status": "skipped_model_not_loaded",
+        "inference_ms": null,
+        "probability_sum_valid": null
+      }
+    },
+    "unet": {
+      "model": {
+        "name": "U-Net Region Localizer",
+        "loaded": false,
+        "status": "weights_missing",
+        "reason": "Optional U-Net localization weights are not present in trained_models/unet/; region localization is disabled.",
+        "optional": true,
+        "input_size": [
+          256,
+          256
+        ]
+      },
+      "contract_verified": false,
+      "inference_smoke_test": {
+        "executed": false,
+        "status": "skipped_model_not_loaded",
+        "inference_ms": null,
+        "probability_sum_valid": null
+      }
+    }
+  },
+  "dataset_evaluations": {}
+}

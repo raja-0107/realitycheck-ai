@@ -1,0 +1,30 @@
+{
+  "model_name": "audio_detector.keras",
+  "architecture": "DualBranchMelMFCC_CNN",
+  "framework": "tensorflow-keras",
+  "tensorflow_version": "2.21.0",
+  "feature_mode": "librosa_mel_mfcc",
+  "mel_shape": [
+    128,
+    128,
+    1
+  ],
+  "mfcc_shape": [
+    40,
+    128,
+    1
+  ],
+  "sample_rate": 16000,
+  "duration_seconds": 4.0,
+  "n_fft": 1024,
+  "hop_length": 256,
+  "n_mels": 128,
+  "n_mfcc": 40,
+  "fmin": 20.0,
+  "htk": true,
+  "mel_norm": "slaney",
+  "top_db": 80.0,
+  "positive_label_index": 1,
+  "last_conv_layer_name": "mel_top_conv",
+  "dataset_source": "https://huggingface.co/datasets/garystafford/deepfake-audio-detection"
+}

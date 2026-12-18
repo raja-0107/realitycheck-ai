@@ -1,0 +1,33 @@
+{
+  "model_file": "audio_detector.keras",
+  "trained_at_utc": "2026-12-10T06:44:32.841103+00:00",
+  "dataset": {
+    "repo_id": "garystafford/deepfake-audio-detection",
+    "url": "https://huggingface.co/datasets/garystafford/deepfake-audio-detection",
+    "license": "CC-BY-4.0",
+    "train_samples": 1155,
+    "val_samples": 247,
+    "test_samples": 248
+  },
+  "metrics": {
+    "train_accuracy_final": 1.0,
+    "val_accuracy_final": 0.437247,
+    "test_accuracy": 0.435484,
+    "test_precision": 0.435484,
+    "test_recall": 1.0,
+    "test_f1_score": 0.606742,
+    "test_roc_auc": 0.916468,
+    "confusion_matrix": {
+      "tn": 0,
+      "fp": 140,
+      "fn": 0,
+      "tp": 108
+    }
+  },
+  "generalization_check": {
+    "status": "warning_overfitting_detected",
+    "train_val_accuracy_gap": 0.562753,
+    "val_test_accuracy_gap": 0.001763,
+    "note": "Evaluated on held-out test clips only; unseen codecs/generators may generalize differently."
+  }
+}

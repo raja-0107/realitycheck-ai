@@ -1,0 +1,35 @@
+{
+  "model_file": "unet_detector.keras",
+  "trained_at_utc": "2026-12-10T06:32:41.492727+00:00",
+  "dataset": {
+    "repo_id": "KhangTruong/Casia-v2.0-Fake",
+    "url": "https://huggingface.co/datasets/KhangTruong/Casia-v2.0-Fake",
+    "license": "cc-by-sa-4.0 (derived from CASIA v2.0 academic forensics dataset)",
+    "train_samples": 3047,
+    "val_samples": 653,
+    "test_samples": 654
+  },
+  "metrics": {
+    "train_dice_final": 0.221057,
+    "val_dice_final": 0.211853,
+    "test_mean_sample_dice": 0.073048,
+    "test_mean_sample_iou": 0.058013,
+    "test_pixel_accuracy": 0.88406,
+    "test_pixel_precision": 0.291179,
+    "test_pixel_recall": 0.185713,
+    "test_pixel_f1_dice": 0.226784,
+    "test_global_iou": 0.127894,
+    "pixel_confusion_matrix": {
+      "tn": 37162530,
+      "fp": 1773990,
+      "fn": 3195280,
+      "tp": 728744
+    }
+  },
+  "generalization_check": {
+    "status": "healthy_within_distribution_fit",
+    "train_val_dice_gap": 0.009205,
+    "val_test_dice_gap": 0.138805,
+    "note": "Evaluated on manipulated CASIA v2.0 masks; combine with ImageManipulationDetector on authentic images."
+  }
+}

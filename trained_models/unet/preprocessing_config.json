@@ -1,0 +1,15 @@
+{
+  "model_name": "unet_detector.keras",
+  "architecture": "UNet2D",
+  "framework": "tensorflow-keras",
+  "tensorflow_version": "2.21.0",
+  "input_size": [
+    256,
+    256
+  ],
+  "color_mode": "RGB",
+  "normalization": "rescale_0_1",
+  "mask_threshold": 0.5,
+  "output_channels": 1,
+  "dataset_source": "https://huggingface.co/datasets/KhangTruong/Casia-v2.0-Fake"
+}

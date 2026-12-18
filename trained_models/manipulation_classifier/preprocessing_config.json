@@ -1,0 +1,15 @@
+{
+  "model_name": "manipulation_detector.keras",
+  "architecture": "MobileNetV2",
+  "framework": "tensorflow-keras",
+  "tensorflow_version": "2.21.0",
+  "input_size": [
+    224,
+    224
+  ],
+  "color_mode": "RGB",
+  "normalization": "minus_1_to_1",
+  "positive_label_index": 1,
+  "last_conv_layer_name": "Conv_1",
+  "dataset_source": "https://www.kaggle.com/datasets/divg07/casia-20-image-tampering-detection-dataset"
+}

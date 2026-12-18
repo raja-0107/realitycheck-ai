@@ -1,0 +1,34 @@
+{
+  "model_file": "speech_detector.keras",
+  "trained_at_utc": "2026-12-10T07:04:16.524824+00:00",
+  "dataset": {
+    "repo_id": "Bisher/ASVspoof_2019_LA",
+    "url": "https://huggingface.co/datasets/Bisher/ASVspoof_2019_LA",
+    "license": "ODC-By (Open Data Commons Attribution License \u2014 preserve ASVspoof attribution)",
+    "train_samples": 5246,
+    "val_samples": 1800,
+    "test_samples": 1754,
+    "speaker_disjoint": true
+  },
+  "metrics": {
+    "train_accuracy_final": 0.979413,
+    "val_accuracy_final": 0.487222,
+    "test_accuracy": 0.510262,
+    "test_precision": 0.966667,
+    "test_recall": 0.032694,
+    "test_f1_score": 0.06325,
+    "test_roc_auc": 0.905292,
+    "confusion_matrix": {
+      "tn": 866,
+      "fp": 1,
+      "fn": 858,
+      "tp": 29
+    }
+  },
+  "generalization_check": {
+    "status": "warning_overfitting_detected",
+    "train_val_accuracy_gap": 0.492191,
+    "val_test_accuracy_gap": 0.02304,
+    "note": "Evaluated on speaker-disjoint held-out test clips; unseen codecs/vocoders may generalize differently."
+  }
+}
