@@ -576,16 +576,6 @@ export function DashboardPage({ onNavigate, onOpenAnalysis }: DashboardPageProps
               </div>
             )}
           </div>
-
-          <div className="rounded-2xl bg-gradient-to-br from-[#2B1B7E] via-[#4C1D95] to-[#6D28D9] text-white p-6 text-center space-y-2 shadow-sm">
-            <div className="w-11 h-11 rounded-xl bg-white/15 border border-white/20 mx-auto flex items-center justify-center">
-              <ShieldCheck className="w-6 h-6 text-white" aria-hidden="true" />
-            </div>
-            <div className="text-lg font-bold tracking-tight">REALITYCHECK AI</div>
-            <div className="text-xs text-purple-100/90">
-              Advanced. Transparent. Reliable.
-            </div>
-          </div>
         </div>
       </section>
     </div>
